@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Booking Lab",
+  "description": "Interactive Monte Carlo simulation lab for hotel overbooking policy, revenue optimization, and walk-risk analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
